@@ -50,7 +50,7 @@ native-symbols = ["minidump-unwind/debuginfo"]
 # Both already in the tree at these versions (no new crate).
 [target.'cfg(windows)'.dependencies]
 getrandom = "0.3"
-minidump-writer = "0.13"
+minidump-writer = "0.15"
 
 [dev-dependencies]
 tempfile.workspace = true
